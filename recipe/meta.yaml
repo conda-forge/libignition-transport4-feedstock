@@ -1,5 +1,5 @@
 {% set base_name = "libignition-transport" %}
-{% set version = "11.4.3" %}
+{% set version = "11.4.4" %}
 {% set major_version = version.split('.')[0] %}
 {% set name = base_name + major_version %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://github.com/ignitionrobotics/ign-transport/archive/ignition-transport{{ major_version }}_{{ version }}.tar.gz
-    sha256: 2db2a13d84abf1f9c47d32de52f1ac116b47d0b79257742f0f939060f803f145
+    sha256: c0515c8c91c09d633d7e1d6c017d22701ff6eb0a1e0045a4716cca1f883f15ba
 
 build:
   number: 0
