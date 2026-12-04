@@ -23,7 +23,7 @@ requirements:
     - {{ stdlib("c") }}
     - make                               # [not win]
     - cmake
-    - pkg-config
+    - pkgconf
   host:
     - libignition-cmake2
     - libignition-msgs8
